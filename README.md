@@ -1,4 +1,44 @@
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode Solutions | Data Structures & Algorithms
+
+Welcome to my **Data Structures and Algorithms** learning repository!
+
+I am a Computer Science student working towards developing a strong foundation in algorithmic problem-solving, computational thinking, and efficient programming.
+
+This repository documents my progress through LeetCode problems, with solutions primarily implemented in **C++**. My focus is on understanding underlying concepts, exploring different problem-solving approaches, analyzing algorithm efficiency, and continuously improving my programming skills.
+
+## 🎯 Learning Objectives
+
+- Develop a strong understanding of fundamental and advanced data structures and algorithms.
+- Strengthen logical reasoning, analytical thinking, and problem-solving abilities.
+- Understand algorithm design, implementation, and optimization.
+- Analyze the time and space complexity of different approaches.
+- Explore alternative solutions and evaluate their efficiency.
+- Apply theoretical concepts to practical programming problems.
+- Maintain consistency and progressively improve through continuous practice.
+
+## 💻 Technical Stack
+
+- **Primary Programming Language:** C++
+- **Problem-Solving Platform:** LeetCode
+
+## 📚 Areas of Exploration
+
+This repository encompasses a broad and evolving range of topics in Data Structures and Algorithms, algorithmic techniques, computational problem-solving, and related areas of computer science.
+
+The scope of exploration will continue to expand as I encounter new concepts, develop technical skills, and take on increasingly challenging problems.
+
+## 📈 Learning Progress
+
+This repository serves as a record of my ongoing learning and development in algorithmic problem-solving.
+
+Each problem provides an opportunity to strengthen conceptual understanding, experiment with different approaches, improve implementation techniques, and develop a deeper appreciation for algorithm efficiency.
+
+My aim is not simply to increase the number of problems solved, but to build the ability to approach unfamiliar problems systematically and develop effective solutions.
+
+---
+
+**Consistency • Conceptual Clarity • Analytical Thinking • Continuous Improvement** 🚀
+A collection of LeetCode questions to ace the coding interview
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
