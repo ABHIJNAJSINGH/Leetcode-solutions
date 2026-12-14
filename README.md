@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Prefix Sum
