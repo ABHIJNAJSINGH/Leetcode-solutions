@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [1480-running-sum-of-1d-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
