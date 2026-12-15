@@ -1,48 +1,70 @@
-<h2><a href="https://leetcode.com/problems/merge-sorted-array">88. Merge Sorted Array</a></h2><h3>Easy</h3><hr><p>You are given two integer arrays <code>nums1</code> and <code>nums2</code>, sorted in <strong>non-decreasing order</strong>, and two integers <code>m</code> and <code>n</code>, representing the number of elements in <code>nums1</code> and <code>nums2</code> respectively.</p>
+# LeetCode 88 — Merge Sorted Array
 
-<p><strong>Merge</strong> <code>nums1</code> and <code>nums2</code> into a single array sorted in <strong>non-decreasing order</strong>.</p>
+**Difficulty:** Easy  
+**Topics:** Array, Two Pointers, Three Pointers  
+**Language:** C++
 
-<p>The final sorted array should not be returned by the function, but instead be <em>stored inside the array </em><code>nums1</code>. To accommodate this, <code>nums1</code> has a length of <code>m + n</code>, where the first <code>m</code> elements denote the elements that should be merged, and the last <code>n</code> elements are set to <code>0</code> and should be ignored. <code>nums2</code> has a length of <code>n</code>.</p>
+## Problem Statement
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+Merge nums2 into nums1, where nums1 has enough trailing space, so that nums1 becomes one sorted array. m and n are the numbers of valid elements in nums1 and nums2.
 
-<pre>
-<strong>Input:</strong> nums1 = [1,2,3,0,0,0], m = 3, nums2 = [2,5,6], n = 3
-<strong>Output:</strong> [1,2,2,3,5,6]
-<strong>Explanation:</strong> The arrays we are merging are [1,2,3] and [2,5,6].
-The result of the merge is [<u>1</u>,<u>2</u>,2,<u>3</u>,5,6] with the underlined elements coming from nums1.
-</pre>
+## Example
 
-<p><strong class="example">Example 2:</strong></p>
+```text
+Input: nums1 = [1,2,3,0,0,0], m = 3; nums2 = [2,5,6], n = 3
+Output: nums1 = [1,2,2,3,5,6]
+```
 
-<pre>
-<strong>Input:</strong> nums1 = [1], m = 1, nums2 = [], n = 0
-<strong>Output:</strong> [1]
-<strong>Explanation:</strong> The arrays we are merging are [1] and [].
-The result of the merge is [1].
-</pre>
+## Approach
 
-<p><strong class="example">Example 3:</strong></p>
+Merge from the back so the valid values already in nums1 are not overwritten. Use p1 = m - 1, p2 = n - 1 and w = m + n - 1. Place the larger of nums1[p1] and nums2[p2] at nums1[w]. Continue while p2 >= 0; any remaining nums1 elements are already in the correct positions.
 
-<pre>
-<strong>Input:</strong> nums1 = [0], m = 0, nums2 = [1], n = 1
-<strong>Output:</strong> [1]
-<strong>Explanation:</strong> The arrays we are merging are [] and [1].
-The result of the merge is [1].
-Note that because m = 0, there are no elements in nums1. The 0 is only there to ensure the merge result can fit in nums1.
-</pre>
+## C++ Solution
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+```cpp
+class Solution {
+public:
+    void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
+        int p1 = m - 1;
+        int p2 = n - 1;
+        int w = m + n - 1;
 
-<ul>
-	<li><code>nums1.length == m + n</code></li>
-	<li><code>nums2.length == n</code></li>
-	<li><code>0 &lt;= m, n &lt;= 200</code></li>
-	<li><code>1 &lt;= m + n &lt;= 200</code></li>
-	<li><code>-10<sup>9</sup> &lt;= nums1[i], nums2[j] &lt;= 10<sup>9</sup></code></li>
-</ul>
+        while(p2 >= 0) {
+            if(p1 >= 0 && nums1[p1] > nums2[p2]) {
+                nums1[w] = nums1[p1];
+                p1--;
+            }
+            else {
+                nums1[w] = nums2[p2];
+                p2--;
+            }
 
-<p>&nbsp;</p>
-<p><strong>Follow up: </strong>Can you come up with an algorithm that runs in <code>O(m + n)</code> time?</p>
+            w--;
+        }
+    }
+};
+```
+
+## Complexity Analysis
+
+| Complexity | Value | Explanation |
+|---|---|---|
+| Time | O(m + n) | Each required element is processed in a bounded number of passes. |
+| Auxiliary Space | O(1) auxiliary space | Excludes the input vector unless otherwise noted. |
+
+## Mistakes and Learning Notes
+
+- Initially redeclared m and n even though they were already function parameters.
+- Copied nums2 into the unused tail of nums1 but did not merge in sorted order; concatenating does not guarantee the result is sorted.
+- Incremented m inside the copy loop unnecessarily.
+- Tried to return m even though the function has return type void.
+- In the three-pointer attempt, the pointers p1, p2 and w needed int declarations.
+- Wrote an invalid while condition with a semicolon: `while(p2 >= 0;)`; the correct syntax has no semicolon inside the condition.
+- Used `nums[w]` instead of `nums1[w]`.
+- The loop must continue while p2 >= 0. If p1 becomes negative, remaining nums2 values still need to be copied; if p2 becomes negative, remaining nums1 values are already in place.
+
+## Key Takeaways
+
+- Merge backwards to avoid overwriting unprocessed nums1 values.
+- The write pointer w moves left after every placement.
+- Only nums2 needs to be exhausted; leftover nums1 values are already correctly positioned.
