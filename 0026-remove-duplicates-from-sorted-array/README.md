@@ -1,56 +1,62 @@
-<h2><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array">26. Remove Duplicates from Sorted Array</a></h2><h3>Easy</h3><hr><p>You are given an integer array <code>nums</code> sorted in <strong>non-decreasing order</strong>. Let <code>k</code> be the number of distinct elements in <code>nums</code>.</p>
+# LeetCode 26 — Remove Duplicates from Sorted Array
 
-<p>Your task is to:</p>
+**Difficulty:** Easy  
+**Topics:** Array, Two Pointers, In-Place  
+**Language:** C++
 
-<ul>
-	<li>Modify <code>nums</code> <a href="https://en.wikipedia.org/wiki/In-place_algorithm" target="_blank"><strong>in-place</strong></a> so that its first <code>k</code> elements contain each distinct value exactly once, in sorted order.</li>
-	<li>Return <code>k</code>.</li>
-</ul>
+## Problem Statement
 
-<p>Only the first <code>k</code> elements of <code>nums</code> are checked. The remaining elements can have any value, and you do not need to change the length of the array.</p>
+Given a sorted array nums, remove duplicates in-place so each unique element appears once. Return the number of unique elements.
 
-<p><strong>Custom Judge:</strong></p>
+## Example
 
-<p>The judge will test your solution with the following code:</p>
+```text
+Input: nums = [1,1,2,2,3]
+Output: k = 3, with the first three elements [1,2,3]
+```
 
-<pre>
-int[] nums = [...]; // Input array
-int[] expectedNums = [...]; // The expected answer with correct length
+## Approach
 
-int k = removeDuplicates(nums); // Calls your implementation
+Because the array is sorted, duplicates are adjacent. Keep j at the index of the last unique value. Scan from i = 1; when nums[i] differs from nums[j], advance j and write nums[i] at the new position. Return j + 1.
 
-assert k == expectedNums.length;
-for (int i = 0; i &lt; k; i++) {
-    assert nums[i] == expectedNums[i];
-}
-</pre>
+## C++ Solution
 
-<p>If all assertions pass, then your solution will be <strong>accepted</strong>.</p>
+```cpp
+class Solution {
+public:
+    int removeDuplicates(vector<int>& nums) {
+        if(nums.empty()) return 0;
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+        int j = 0;
 
-<pre>
-<strong>Input:</strong> nums = [1,1,2]
-<strong>Output:</strong> 2, nums = [1,2,_]
-<strong>Explanation:</strong> Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.
-It does not matter what you leave beyond the returned k (hence they are underscores).
-</pre>
+        for(int i = 1; i < nums.size(); i++) {
+            if(nums[j] != nums[i]) {
+                j++;
+                nums[j] = nums[i];
+            }
+        }
 
-<p><strong class="example">Example 2:</strong></p>
+        return j + 1;
+    }
+};
+```
 
-<pre>
-<strong>Input:</strong> nums = [0,0,1,1,1,2,2,3,3,4]
-<strong>Output:</strong> 5, nums = [0,1,2,3,4,_,_,_,_,_]
-<strong>Explanation:</strong> Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.
-It does not matter what you leave beyond the returned k (hence they are underscores).
-</pre>
+## Complexity Analysis
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+| Complexity | Value | Explanation |
+|---|---|---|
+| Time | O(n) | Each required element is processed in a bounded number of passes. |
+| Auxiliary Space | O(1) auxiliary space | Excludes the input vector unless otherwise noted. |
 
-<ul>
-	<li><code>1 &lt;= nums.length &lt;= 3 * 10<sup>4</sup></code></li>
-	<li><code>-100 &lt;= nums[i] &lt;= 100</code></li>
-	<li><code>nums</code> is sorted in <strong>non-decreasing</strong> order.</li>
-</ul>
+## Mistakes and Learning Notes
+
+- Initially considered shifting later elements left whenever a duplicate was found. Repeated shifting is unnecessary and can lead to O(n^2) work.
+- Started drafting the loop from i = 0; the first element is already treated as unique, so scanning should start at i = 1.
+- Needed to return j + 1, not j, because j is the index of the last unique element while j + 1 is the count.
+- The empty-vector case must return 0 before accessing an element.
+
+## Key Takeaways
+
+- Sorted order makes equal values adjacent, so compare the current value with the last unique value.
+- j is an index, not a count.
+- Return j + 1 for a non-empty vector.
