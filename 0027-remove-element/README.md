@@ -1,58 +1,59 @@
-<h2><a href="https://leetcode.com/problems/remove-element">27. Remove Element</a></h2><h3>Easy</h3><hr><p>Given an integer array <code>nums</code> and an integer <code>val</code>, remove all occurrences of <code>val</code> in <code>nums</code> <a href="https://en.wikipedia.org/wiki/In-place_algorithm" target="_blank"><strong>in-place</strong></a>. The order of the elements may be changed. Then return <em>the number of elements in </em><code>nums</code><em> which are not equal to </em><code>val</code>.</p>
+# LeetCode 27 — Remove Element
 
-<p>Consider the number of elements in <code>nums</code> which are not equal to <code>val</code> be <code>k</code>, to get accepted, you need to do the following things:</p>
+**Difficulty:** Easy  
+**Topics:** Array, Two Pointers, In-Place  
+**Language:** C++
 
-<ul>
-	<li>Change the array <code>nums</code> such that the first <code>k</code> elements of <code>nums</code> contain the elements which are not equal to <code>val</code>. The remaining elements of <code>nums</code> are not important as well as the size of <code>nums</code>.</li>
-	<li>Return <code>k</code>.</li>
-</ul>
+## Problem Statement
 
-<p><strong>Custom Judge:</strong></p>
+Remove all occurrences of val from nums in-place and return k, the number of elements not equal to val. The first k positions must contain the kept elements.
 
-<p>The judge will test your solution with the following code:</p>
+## Example
 
-<pre>
-int[] nums = [...]; // Input array
-int val = ...; // Value to remove
-int[] expectedNums = [...]; // The expected answer with correct length.
-                            // It is sorted with no values equaling val.
+```text
+Input: nums = [3,2,2,3], val = 3
+Output: k = 2, with the first two elements [2,2]
+```
 
-int k = removeElement(nums, val); // Calls your implementation
+## Approach
 
-assert k == expectedNums.length;
-sort(nums, 0, k); // Sort the first k elements of nums
-for (int i = 0; i &lt; actualLength; i++) {
-    assert nums[i] == expectedNums[i];
-}
-</pre>
+Use i to scan the vector and j to mark where the next element not equal to val should be written. Copy valid elements forward and return j.
 
-<p>If all assertions pass, then your solution will be <strong>accepted</strong>.</p>
+## C++ Solution
 
-<p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+```cpp
+class Solution {
+public:
+    int removeElement(vector<int>& nums, int val) {
+        int j = 0;
 
-<pre>
-<strong>Input:</strong> nums = [3,2,2,3], val = 3
-<strong>Output:</strong> 2, nums = [2,2,_,_]
-<strong>Explanation:</strong> Your function should return k = 2, with the first two elements of nums being 2.
-It does not matter what you leave beyond the returned k (hence they are underscores).
-</pre>
+        for(int i = 0; i < nums.size(); i++) {
+            if(nums[i] != val) {
+                nums[j] = nums[i];
+                j++;
+            }
+        }
 
-<p><strong class="example">Example 2:</strong></p>
+        return j;
+    }
+};
+```
 
-<pre>
-<strong>Input:</strong> nums = [0,1,2,2,3,0,4,2], val = 2
-<strong>Output:</strong> 5, nums = [0,1,4,0,3,_,_,_]
-<strong>Explanation:</strong> Your function should return k = 5, with the first five elements of nums containing 0, 0, 1, 3, and 4.
-Note that the five elements can be returned in any order.
-It does not matter what you leave beyond the returned k (hence they are underscores).
-</pre>
+## Complexity Analysis
 
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
+| Complexity | Value | Explanation |
+|---|---|---|
+| Time | O(n) | Each required element is processed in a bounded number of passes. |
+| Auxiliary Space | O(1) auxiliary space | Excludes the input vector unless otherwise noted. |
 
-<ul>
-	<li><code>0 &lt;= nums.length &lt;= 100</code></li>
-	<li><code>0 &lt;= nums[i] &lt;= 50</code></li>
-	<li><code>0 &lt;= val &lt;= 100</code></li>
-</ul>
+## Mistakes and Learning Notes
+
+- Initially reused the condition `nums[i] != 0` from Move Zeroes. This problem asks us to remove val, so the condition must be `nums[i] != val`.
+- The pointer j should increase only after a valid element has been copied.
+- Return j because it counts the kept elements; it is not necessarily equal to nums.size().
+
+## Key Takeaways
+
+- The same write-pointer pattern can solve different filtering problems.
+- Change the condition to match the value the problem asks you to remove.
+- The first k positions are what matter; the vector does not need to be physically resized.
