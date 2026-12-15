@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
