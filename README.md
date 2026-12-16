@@ -85,10 +85,16 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
