@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0905-sort-array-by-parity](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -97,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0001-two-sum](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
 |  |
 | ------- |
@@ -105,4 +109,5 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
