@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0027-remove-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0027-remove-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
