@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0027-remove-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Sorting
 |  |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0088-merge-sorted-array](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0905-sort-array-by-parity) |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0169-majority-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
@@ -113,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
@@ -127,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
