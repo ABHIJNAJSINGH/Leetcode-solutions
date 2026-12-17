@@ -98,12 +98,14 @@ A collection of LeetCode questions to ace the coding interview
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/ABHIJNAJSINGH/Leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Binary Search
 |  |
